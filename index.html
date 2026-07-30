@@ -1,329 +1,1348 @@
-```html
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hybrid Fitness | Treino ABC Adaptável com IA</title>
+  <meta name="description" content="Treino ABC inteligente para fazer em casa ou na academia. Coach de IA que ajusta sua rotina em segundos. Receba seu acesso imediato via Kiwify.">
+  <link rel="canonical" href="https://hybridfitness.app/">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hybrid Fitness | Treino ABC Adaptável com IA">
+  <meta property="og:description" content="Treino ABC inteligente para fazer em casa ou na academia. Coach de IA que ajusta sua rotina em segundos. Assine e receba o acesso no seu e-mail.">
+  <meta property="og:url" content="https://hybridfitness.app/">
+  <meta property="og:image" content="https://hybridfitness.app/og-image.jpg">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hybrid Fitness | Treino ABC Adaptável com IA">
+  <meta name="twitter:description" content="Treino ABC inteligente para fazer em casa ou na academia. Coach de IA que ajusta sua rotina em segundos. Assine e receba o acesso no seu e-mail.">
+  <meta name="twitter:image" content="https://hybridfitness.app/og-image.jpg">
 
-<title>HybridFitness - Train Anywhere</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Bebas+Neue&display=swap" rel="stylesheet">
 
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tracking Tags -->
+  <!-- GTAG -->
+  <!-- PIXEL -->
 
-<style>
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        "name": "Hybrid Fitness App - Assinatura Mensal",
+        "description": "Aplicativo de treino A/B/C inteligente adaptável para casa, halteres ou academia com assistente de IA.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Hybrid Fitness"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "29.90",
+          "priceCurrency": "BRL",
+          "priceValidUntil": "2027-12-31",
+          "availability": "https://schema.org/InStock",
+          "url": "https://hybridfitness.app/#CHECKOUT_KIWIFY"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quanto tempo dura cada treino?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Os treinos duram de 30 a 45 minutos. Se tiver pouco tempo, basta pedir ao Coach de IA para reescrever a sessão para 20 minutos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Preciso de equipamentos de academia?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. O aplicativo adapta os exercícios se você treina usando apenas o peso do corpo, halteres simples ou aparelhos de academia completa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Serve para quem nunca treinou?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Todos os exercícios contam com vídeos de demonstração e instruções de execução passo a passo para garantir total segurança."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Tenho lesão ou limitação física. Posso usar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Você pode avisar a IA sobre sua restrição (ex: 'dor no joelho') e ela substitui imediatamente os exercícios afetados por alternativas seguras."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual é o valor e formas de pagamento?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A assinatura mensal custa R$ 29,90 por mês processada com total segurança na Kiwify, podendo ser paga via PIX ou cartão de crédito."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como recebo o acesso depois de pagar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Assim que seu pagamento for aprovado pela Kiwify, você receberá um e-mail automático com seu link individual e instruções para liberar sua conta e começar imediatamente."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "É cobrança mensal? Como cancelo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim, é uma assinatura mensal sem fidelidade. Você pode cancelar em 1 clique a qualquer momento direto na plataforma da Kiwify ou no seu e-mail de confirmação."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
+  <style>
+    /* CSS RESET & VARIABLES */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-body{
-    font-family:'Inter',sans-serif;
-    background:#0b0b0b;
-    color:white;
-    overflow-x:hidden;
-}
+    :root {
+      --bg-obsidian: #080808;
+      --panel-bg: #111111;
+      --border-hard: rgba(255, 255, 255, 0.1);
+      --ember: #FF4D00;
+      --text-white: #FFFFFF;
+      --text-zinc: #A1A1AA;
+      --font-heading: 'Bebas Neue', sans-serif;
+      --font-body: 'Barlow', sans-serif;
+    }
 
-.hero{
-    min-height:100vh;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    padding:60px 20px;
-    background:
-    radial-gradient(circle at top,#ff000025,transparent 40%),
-    linear-gradient(to bottom,#0b0b0b,#111111);
-}
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-obsidian);
+      color: var(--text-white);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.5;
+    }
 
-.container{
-    max-width:1200px;
-    width:100%;
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:60px;
-    align-items:center;
-}
+    body {
+      overflow-x: hidden;
+      padding-bottom: 75px; /* Spacing for sticky mobile CTA */
+    }
 
-.logo{
-    width:120px;
-    margin-bottom:25px;
-    border-radius:24px;
-    box-shadow:0 0 30px rgba(255,0,0,0.25);
-}
+    @media (min-width: 1024px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
 
-.badge{
-    display:inline-block;
-    background:#ff000015;
-    border:1px solid #ff000040;
-    color:#ff4d4d;
-    padding:10px 18px;
-    border-radius:999px;
-    font-size:14px;
-    margin-bottom:25px;
-}
+    /* TYPOGRAPHY */
+    h1, h2, h3 {
+      font-family: var(--font-heading);
+      font-style: italic;
+      text-transform: uppercase;
+      line-height: 0.85;
+      letter-spacing: 0.02em;
+    }
 
-h1{
-    font-size:64px;
-    line-height:1.1;
-    font-weight:800;
-    margin-bottom:25px;
-}
+    h1 {
+      font-size: clamp(3rem, 10vw, 8rem);
+      margin-bottom: 1.5rem;
+    }
 
-h1 span{
-    color:#ff2d2d;
-}
+    h2 {
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      margin-bottom: 2rem;
+    }
 
-.description{
-    font-size:20px;
-    color:#b3b3b3;
-    line-height:1.7;
-    margin-bottom:35px;
-}
+    h3 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+    }
 
-.cta{
-    display:inline-block;
-    background:#ff2d2d;
-    color:white;
-    text-decoration:none;
-    padding:18px 40px;
-    border-radius:16px;
-    font-size:20px;
-    font-weight:700;
-    transition:0.3s;
-    box-shadow:0 0 25px rgba(255,0,0,0.4);
-}
+    p {
+      color: var(--text-zinc);
+      font-size: 1.125rem;
+    }
 
-.cta:hover{
-    transform:translateY(-3px);
-    background:#ff4444;
-}
+    .eyebrow-label {
+      font-family: var(--font-body);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.3em;
+      font-size: 0.6875rem; /* 11px */
+      color: var(--ember);
+      display: inline-block;
+      margin-bottom: 0.75rem;
+    }
 
-.price{
-    margin-top:20px;
-    color:#9ca3af;
-    font-size:16px;
-}
+    /* BRUTALIST UI COMPONENTS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--ember);
+      color: #000000;
+      font-family: var(--font-body);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      text-decoration: none;
+      padding: 1.25rem 2rem;
+      font-size: 1.125rem;
+      border: none;
+      border-radius: 0;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+      box-shadow: 16px 16px 0 rgba(0,0,0,0.5);
+      width: 100%;
+      text-align: center;
+    }
 
-.mockup{
-    position:relative;
-}
+    .btn:hover, .btn:focus {
+      background-color: #FFFFFF;
+      color: #000000;
+      outline: 2px solid var(--ember);
+    }
 
-.mockup img{
-    width:100%;
-    border-radius:30px;
-    border:1px solid #333;
-    box-shadow:0 0 50px rgba(255,0,0,0.2);
-}
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--text-white);
+      border: 1px solid var(--ember);
+      box-shadow: none;
+      padding: 0.75rem 1.25rem;
+      font-size: 0.875rem;
+      width: auto;
+    }
 
-.features{
-    padding:100px 20px;
-    background:#111111;
-}
+    .btn-secondary:hover {
+      background-color: var(--ember);
+      color: #000000;
+      border-color: var(--ember);
+      outline: none;
+    }
 
-.features-container{
-    max-width:1200px;
-    margin:auto;
-}
+    .panel {
+      background-color: var(--panel-bg);
+      border: 1px solid var(--border-hard);
+      border-radius: 0;
+      position: relative;
+      padding: 2rem;
+      box-shadow: 16px 16px 0 rgba(0,0,0,0.5);
+    }
 
-.section-title{
-    text-align:center;
-    font-size:48px;
-    margin-bottom:60px;
-    font-weight:800;
-}
+    .panel::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background-color: var(--ember);
+    }
 
-.cards{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-    gap:25px;
-}
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
 
-.card{
-    background:#1a1a1a;
-    padding:35px;
-    border-radius:24px;
-    border:1px solid #2b2b2b;
-    transition:0.3s;
-}
+    section {
+      padding: 4rem 0;
+      border-bottom: 1px solid var(--border-hard);
+    }
 
-.card:hover{
-    transform:translateY(-6px);
-    border-color:#ff2d2d;
-}
+    @media (min-width: 768px) {
+      section {
+        padding: 6rem 0;
+      }
+    }
 
-.card h3{
-    margin-bottom:15px;
-    font-size:24px;
-}
+    .microcopy {
+      font-size: 0.8125rem; /* 13px */
+      color: var(--text-zinc);
+      margin-top: 0.75rem;
+      display: block;
+      text-align: center;
+      line-height: 1.4;
+    }
 
-.card p{
-    color:#b3b3b3;
-    line-height:1.7;
-}
+    /* HEADER */
+    header {
+      background-color: var(--bg-obsidian);
+      border-bottom: 1px solid var(--border-hard);
+      padding: 1.25rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
 
-.final{
-    padding:100px 20px;
-    text-align:center;
-    background:
-    radial-gradient(circle at center,#ff000015,transparent 50%),
-    #0b0b0b;
-}
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
 
-.final h2{
-    font-size:52px;
-    margin-bottom:25px;
-}
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
 
-.final p{
-    max-width:700px;
-    margin:auto;
-    color:#b3b3b3;
-    font-size:20px;
-    line-height:1.8;
-    margin-bottom:40px;
-}
+    .logo-flame {
+      width: 36px;
+      height: 36px;
+      background-color: var(--ember);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
 
-footer{
-    text-align:center;
-    padding:30px;
-    border-top:1px solid #222;
-    color:#777;
-}
+    .logo-flame svg {
+      width: 20px;
+      height: 20px;
+      fill: #000000;
+    }
 
-@media(max-width:900px){
+    .brand-name {
+      font-family: var(--font-heading);
+      font-style: italic;
+      font-size: 1.75rem;
+      color: var(--text-white);
+      letter-spacing: 0.05em;
+    }
 
-.container{
-    grid-template-columns:1fr;
-    text-align:center;
-}
+    /* HERO SECTION */
+    .hero {
+      padding-top: 3rem;
+      padding-bottom: 4rem;
+    }
 
-h1{
-    font-size:46px;
-}
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
 
-.section-title{
-    font-size:36px;
-}
+    @media (min-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1.2fr 0.8fr;
+      }
+    }
 
-.final h2{
-    font-size:40px;
-}
+    .hero-content {
+      max-width: 750px;
+    }
 
-}
+    .hero-subhead {
+      font-size: 1.25rem;
+      margin-bottom: 2rem;
+      color: var(--text-white);
+    }
 
-</style>
+    .hero-cta-box {
+      max-width: 520px;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-proof-badges {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      border-top: 1px solid var(--border-hard);
+      padding-top: 1.5rem;
+    }
+
+    .badge-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .badge-item span {
+      font-family: var(--font-heading);
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--text-white);
+    }
+
+    .badge-item p {
+      font-size: 0.75rem;
+      line-height: 1.2;
+    }
+
+    /* HERO VISUAL MOCKUP */
+    .app-mockup {
+      background: var(--panel-bg);
+      border: 1px solid var(--border-hard);
+      padding: 1.5rem;
+      position: relative;
+      box-shadow: 16px 16px 0 rgba(0,0,0,0.8);
+    }
+
+    .app-mockup::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--ember);
+    }
+
+    .app-header-sim {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border-hard);
+      padding-bottom: 1rem;
+      margin-bottom: 1rem;
+      font-family: var(--font-heading);
+      font-style: italic;
+      font-size: 1.25rem;
+    }
+
+    .workout-tag {
+      background: rgba(255, 77, 0, 0.1);
+      color: var(--ember);
+      border: 1px solid var(--ember);
+      padding: 0.2rem 0.5rem;
+      font-size: 0.75rem;
+      font-family: var(--font-body);
+      font-style: normal;
+      font-weight: 700;
+    }
+
+    .exercise-card-sim {
+      background: #181818;
+      border: 1px solid var(--border-hard);
+      padding: 1rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .ex-info h4 {
+      font-family: var(--font-heading);
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--text-white);
+    }
+
+    .ex-info p {
+      font-size: 0.85rem;
+    }
+
+    .play-btn-sim {
+      width: 32px;
+      height: 32px;
+      border: 1px solid var(--ember);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ember);
+      font-size: 0.75rem;
+    }
+
+    /* PARA QUEM É / NÃO É */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .split-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .filter-list {
+      list-style: none;
+      margin-top: 1.5rem;
+    }
+
+    .filter-list li {
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--border-hard);
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 1rem;
+    }
+
+    .filter-list li::before {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      line-height: 1;
+    }
+
+    .is-for li::before {
+      content: "[+]";
+      color: var(--ember);
+    }
+
+    .not-for li::before {
+      content: "[-]";
+      color: var(--text-zinc);
+    }
+
+    /* COMO FUNCIONA */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      margin-bottom: 3rem;
+    }
+
+    @media (min-width: 768px) {
+      .steps-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .step-number {
+      font-family: var(--font-heading);
+      font-style: italic;
+      font-size: 4.5rem;
+      color: var(--ember);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    .step-card h3 {
+      margin-bottom: 0.75rem;
+      color: var(--text-white);
+    }
+
+    /* BENEFÍCIOS GRID */
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .benefits-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .benefit-card {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .benefit-card h3 {
+      margin-bottom: 0.5rem;
+      color: var(--text-white);
+    }
+
+    .feature-tag {
+      font-size: 0.85rem;
+      color: var(--text-zinc);
+      margin-top: 1rem;
+      font-style: italic;
+    }
+
+    /* COACH IA DEMO */
+    .chat-container {
+      max-width: 700px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .chat-bubble {
+      padding: 1.25rem;
+      max-width: 85%;
+      border: 1px solid var(--border-hard);
+    }
+
+    .chat-user {
+      align-self: flex-end;
+      background-color: #181818;
+      border-color: rgba(255,255,255,0.2);
+    }
+
+    .chat-ai {
+      align-self: flex-start;
+      background-color: var(--panel-bg);
+      border-left: 2px solid var(--ember);
+    }
+
+    .chat-author {
+      font-family: var(--font-body);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.3em;
+      font-size: 0.625rem;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .chat-user .chat-author {
+      color: var(--text-zinc);
+      text-align: right;
+    }
+
+    .chat-ai .chat-author {
+      color: var(--ember);
+    }
+
+    .chat-bubble p {
+      color: var(--text-white);
+      font-size: 1rem;
+    }
+
+    /* PROVA SOCIAL */
+    .social-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .social-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .testimonial-card p {
+      color: var(--text-white);
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .testimonial-meta {
+      border-top: 1px solid var(--border-hard);
+      padding-top: 0.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .testimonial-name {
+      font-family: var(--font-heading);
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--text-white);
+    }
+
+    .testimonial-result {
+      font-family: var(--font-heading);
+      font-style: italic;
+      color: var(--ember);
+      font-size: 1.25rem;
+    }
+
+    /* FAQ ACCORDION */
+    .faq-container {
+      max-width: 800px;
+      margin: 0 auto 3rem auto;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border-hard);
+      background-color: var(--panel-bg);
+      margin-bottom: 1rem;
+    }
+
+    .faq-button {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      padding: 1.5rem;
+      color: var(--text-white);
+      font-family: var(--font-heading);
+      font-style: italic;
+      font-size: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .faq-button:focus {
+      outline: 2px solid var(--ember);
+    }
+
+    .faq-icon {
+      font-family: var(--font-body);
+      font-style: normal;
+      color: var(--ember);
+      font-size: 1.5rem;
+      font-weight: 700;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-content {
+      padding: 0 1.5rem 1.5rem 1.5rem;
+      display: none;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      padding-top: 1rem;
+    }
+
+    .faq-item.active .faq-content {
+      display: block;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    /* OFERTA / PREÇO */
+    .pricing-container {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .pricing-card {
+      text-align: center;
+      padding: 3rem 2rem;
+    }
+
+    .price-anchor {
+      text-decoration: line-through;
+      color: var(--text-zinc);
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .price-main {
+      font-family: var(--font-heading);
+      font-style: italic;
+      font-size: 4.5rem;
+      color: var(--text-white);
+      line-height: 1;
+      margin-bottom: 0.25rem;
+    }
+
+    .price-main span {
+      color: var(--ember);
+    }
+
+    .price-period {
+      color: var(--text-zinc);
+      font-size: 0.875rem;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .price-badge-terms {
+      display: inline-block;
+      background: rgba(255, 77, 0, 0.1);
+      border: 1px solid var(--ember);
+      color: var(--text-white);
+      font-size: 0.85rem;
+      padding: 0.4rem 0.8rem;
+      margin-bottom: 2rem;
+      font-weight: 600;
+    }
+
+    .guarantee-box {
+      border: 1px solid var(--border-hard);
+      padding: 1.25rem;
+      margin-top: 2rem;
+      background: #181818;
+      text-align: left;
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .guarantee-icon {
+      font-family: var(--font-heading);
+      font-style: italic;
+      font-size: 2.5rem;
+      color: var(--ember);
+      line-height: 1;
+    }
+
+    /* CTA FINAL */
+    .cta-final {
+      text-align: center;
+      background: linear-gradient(180deg, var(--bg-obsidian) 0%, #150600 100%);
+      padding: 6rem 0;
+    }
+
+    .cta-final-box {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--border-hard);
+      padding: 2.5rem 0;
+      background: #000000;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .footer-inner {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .footer-links a {
+      color: var(--text-zinc);
+      text-decoration: none;
+      font-size: 0.875rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--text-white);
+    }
+
+    /* STICKY MOBILE CTA BAR */
+    .sticky-mobile-cta {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--bg-obsidian);
+      border-top: 2px solid var(--ember);
+      padding: 0.75rem 1rem;
+      z-index: 999;
+      display: block;
+    }
+
+    @media (min-width: 1024px) {
+      .sticky-mobile-cta {
+        display: none;
+      }
+    }
+  </style>
 </head>
-
 <body>
 
-<section class="hero">
+  <!-- HEADER -->
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="Hybrid Fitness Home">
+        <div class="logo-flame" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 23c6.075 0 11-4.925 11-11 0-4.12-2.267-7.712-5.632-9.582a1 1 0 0 0-1.393 1.139C16.82 7.02 17 8.487 17 10c0 1.04-.187 2.036-.528 2.959a1 1 0 0 1-1.859-.68C14.88 11.43 15 10.73 15 10c0-2.457-.688-4.752-1.89-6.702a1 1 0 0 0-1.637-.123C9.37 5.86 7 9.16 7 13c0 .338.021.671.061 1a1 1 0 0 1-1.982.25C5.027 13.623 5 12.82 5 12c0-1.723.407-3.35 1.13-4.793a1 1 0 0 0-1.583-1.12C2.923 8.3 2 10.54 2 13c0 6.075 4.925 11 11 11z"/>
+          </svg>
+        </div>
+        <span class="brand-name">HYBRID FITNESS</span>
+      </a>
+      <!-- SUBSTITUIR PELO LINK DO CHECKOUT KIWIFY -->
+      <a href="#CHECKOUT_KIWIFY" target="_blank" rel="noopener" data-cta="header" class="btn btn-secondary">VER PLANOS</a>
+    </div>
+  </header>
 
-<div class="container">
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow-label">Treino ABC Adaptável com IA</span>
+          <h1>Evolua Seu Corpo em Qualquer Lugar Sem Perder Tempo</h1>
+          <p class="hero-subhead">
+            Treine em casa ou na academia com a rotina exata para seu nível, reescrita em segundos pelo nosso Coach de IA.
+          </p>
+          
+          <div class="hero-cta-box">
+            <!-- SUBSTITUIR PELO LINK DO CHECKOUT KIWIFY -->
+            <a href="#CHECKOUT_KIWIFY" target="_blank" rel="noopener" data-cta="hero" class="btn">QUERO MEU PLANO AGORA</a>
+            <span class="microcopy">Pagamento seguro na Kiwify · Acesso enviado no seu e-mail em minutos · Cancele quando quiser</span>
+          </div>
 
-<div>
+          <div class="hero-proof-badges">
+            <div class="badge-item">
+              <span>ZERO</span>
+              <p>Necessidade de equipamentos para começar</p>
+            </div>
+            <div class="badge-item">
+              <span>12 MIN</span>
+              <p>Tempo de setup inicial no aplicativo</p>
+            </div>
+            <div class="badge-item">
+              <span>100% IA</span>
+              <p>Ajusta cargas e rotinas sob demanda</p>
+            </div>
+          </div>
+        </div>
 
-<img class="logo" src="https://i.imgur.com/gOo9A0v.png">
+        <!-- MOCKUP VISUAL DA APLICAÇÃO -->
+        <div class="app-mockup-wrapper">
+          <div class="app-mockup">
+            <div class="app-header-sim">
+              <span>TREINO A · PEITO E TRÍCEPS</span>
+              <span class="workout-tag">CASA (HALTERES)</span>
+            </div>
+            
+            <div class="exercise-card-sim">
+              <div class="ex-info">
+                <h4>Supino Reto com Halteres</h4>
+                <p>4 séries × 10-12 reps · Rest: 60s</p>
+              </div>
+              <div class="play-btn-sim" aria-hidden="true">▶</div>
+            </div>
 
-<div class="badge">
-🔥 FITNESS APP FOR HOME & GYM
-</div>
+            <div class="exercise-card-sim">
+              <div class="ex-info">
+                <h4>Flexão de Braços Apoiada</h4>
+                <p>3 séries × Até a falha · Rest: 45s</p>
+              </div>
+              <div class="play-btn-sim" aria-hidden="true">▶</div>
+            </div>
 
-<h1>
-Transform Your Body With <span>HybridFitness</span>
-</h1>
+            <div class="exercise-card-sim">
+              <div class="ex-info">
+                <h4>Tríceps Testa no Chão</h4>
+                <p>4 séries × 12 reps · Rest: 60s</p>
+              </div>
+              <div class="play-btn-sim" aria-hidden="true">▶</div>
+            </div>
 
-<p class="description">
-The complete fitness app designed for people who want real results.
-Train at home or at the gym with powerful workouts, progress tracking, and a premium fitness experience directly on your phone.
-</p>
+            <div style="margin-top: 1.5rem; background: #181818; padding: 0.75rem; border-left: 2px solid var(--ember);">
+              <span class="eyebrow-label" style="margin-bottom:0.2rem; font-size:0.6rem;">COACH IA ATIVO</span>
+              <p style="font-size:0.8rem; color: var(--text-white);">"Troquei os aparelhos por variações com halteres para seu treino de hoje."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<a href="#checkout" class="cta">
-START NOW
-</a>
+    <!-- PARA QUEM É / NÃO É -->
+    <section>
+      <div class="container">
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
+          <span class="eyebrow-label">Filtro de Eficiência</span>
+          <h2>Este Aplicativo Serve Para Você?</h2>
+        </div>
 
-<div class="price">
-Only $8/month
-</div>
+        <div class="split-grid">
+          <div class="panel">
+            <span class="eyebrow-label">Para quem é</span>
+            <h3>Para Você Que...</h3>
+            <ul class="filter-list is-for">
+              <li>Quer treinar em casa sem investir em equipamentos caros.</li>
+              <li>Sente vergonha ou perda de tempo montando treino na academia.</li>
+              <li>Tem rotina corrida e precisa de sessões diretas e eficientes.</li>
+              <li>Busca saber exatamente qual exercício fazer, séries e repetições.</li>
+              <li>Quer acompanhar sua evolução de força de forma clara.</li>
+            </ul>
+          </div>
 
-</div>
+          <div class="panel" style="background-color: #0c0c0c;">
+            <span class="eyebrow-label" style="color: var(--text-zinc);">Para quem NÃO é</span>
+            <h3>NÃO Serve Se Você...</h3>
+            <ul class="filter-list not-for">
+              <li>Procura fórmulas mágicas de transformação em 7 dias.</li>
+              <li>Prefere pagar mensalidade de personal presencial sem usar.</li>
+              <li>Recusa-se a seguir uma estrutura simples de treino A/B/C.</li>
+              <li>Espera resultados consistentes sem treinar pelo menos 3x por semana.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<div class="mockup">
-<img src="https://i.imgur.com/gOo9A0v.png">
-</div>
+    <!-- COMO FUNCIONA -->
+    <section>
+      <div class="container">
+        <div style="max-width: 700px; margin-bottom: 3rem;">
+          <span class="eyebrow-label">Entrega Direta</span>
+          <h2>Como Funciona</h2>
+        </div>
 
-</div>
+        <div class="steps-grid">
+          <div class="panel step-card">
+            <div class="step-number">01</div>
+            <h3>Assine na Kiwify</h3>
+            <p>Escolha seu plano e conclua a assinatura em ambiente 100% seguro com PIX ou cartão.</p>
+          </div>
 
-</section>
+          <div class="panel step-card">
+            <div class="step-number">02</div>
+            <h3>Receba no E-mail</h3>
+            <p>Assim que o pagamento for aprovado, seu link individual de acesso chega na sua caixa de entrada.</p>
+          </div>
 
-<section class="features">
+          <div class="panel step-card">
+            <div class="step-number">03</div>
+            <h3>Monte seu ABC em 2 min</h3>
+            <p>Abra o aplicativo no celular, configure seu local de treino e comece a treinar hoje mesmo.</p>
+          </div>
+        </div>
 
-<div class="features-container">
+        <div style="max-width: 480px; margin: 0 auto; text-align: center;">
+          <!-- SUBSTITUIR PELO LINK DO CHECKOUT KIWIFY -->
+          <a href="#CHECKOUT_KIWIFY" target="_blank" rel="noopener" data-cta="meio" class="btn">COMEÇAR MEU TREINO HOJE</a>
+        </div>
+      </div>
+    </section>
 
-<h2 class="section-title">
-Why Choose HybridFitness?
-</h2>
+    <!-- GRID DE BENEFÍCIOS -->
+    <section>
+      <div class="container">
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
+          <span class="eyebrow-label">Resultados Concretos</span>
+          <h2>Tudo Para Garantir Sua Evolução</h2>
+        </div>
 
-<div class="cards">
+        <div class="benefits-grid">
+          <div class="panel benefit-card">
+            <div>
+              <span class="eyebrow-label">Evolução Contínua</span>
+              <h3>Divisão Perfeita de Estímulo</h3>
+              <p>Trabalhe cada músculo com a frequência certa para hipertrofia sem causar fadiga excessiva.</p>
+            </div>
+            <span class="feature-tag">(Rotina A/B/C Estruturada)</span>
+          </div>
 
-<div class="card">
-<h3>🏋️ Complete Workouts</h3>
-<p>
-Access professional workout plans for muscle gain, weight loss, strength, and conditioning.
-</p>
-</div>
+          <div class="panel benefit-card">
+            <div>
+              <span class="eyebrow-label">Zero Bloqueios</span>
+              <h3>Treine Onde Estiver</h3>
+              <p>Mude o ambiente no app e continue progredindo mesmo viajando ou sem ir à academia.</p>
+            </div>
+            <span class="feature-tag">(Algoritmo Adaptativo de Local)</span>
+          </div>
 
-<div class="card">
-<h3>📈 Progress Tracking</h3>
-<p>
-Track your workouts, evolution, and stay motivated with a premium app experience.
-</p>
-</div>
+          <div class="panel benefit-card">
+            <div>
+              <span class="eyebrow-label">Sem Falhas de Carga</span>
+              <h3>Ajuste Imediato de Treino</h3>
+              <p>Altere a duração da sessão ou substitua aparelhos cheios na academia em tempo real.</p>
+            </div>
+            <span class="feature-tag">(Coach Integrado com IA)</span>
+          </div>
 
-<div class="card">
-<h3>📱 Install Like an App</h3>
-<p>
-Use directly from your browser and add to your home screen in seconds.
-</p>
-</div>
+          <div class="panel benefit-card">
+            <div>
+              <span class="eyebrow-label">Execução Segura</span>
+              <h3>Postura Correta Garantida</h3>
+              <p>Elimine o risco de lesões visualizando o movimento exato antes de executar cada série.</p>
+            </div>
+            <span class="feature-tag">(Vídeo-Aulas e Guia Passo a Passo)</span>
+          </div>
 
-<div class="card">
-<h3>🔥 Train Anywhere</h3>
-<p>
-Perfect for both gym workouts and home training anytime you want.
-</p>
-</div>
+          <div class="panel benefit-card">
+            <div>
+              <span class="eyebrow-label">Clareza Total</span>
+              <h3>Histórico Sem Complicação</h3>
+              <p>Acompanhe suas cargas e repetições salvas automaticamente para garantir a progressão.</p>
+            </div>
+            <span class="feature-tag">(Sincronização em Nuvem)</span>
+          </div>
 
-</div>
+          <div class="panel benefit-card">
+            <div>
+              <span class="eyebrow-label">Uso Sem Fronteiras</span>
+              <h3>Interface no Seu Idioma</h3>
+              <p>Utilize o aplicativo nativamente em Português, Inglês ou Espanhol sem configurações manuais.</p>
+            </div>
+            <span class="feature-tag">(Multi-idioma Automático)</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-</div>
+    <!-- BLOCO COACH DE IA DEMO -->
+    <section>
+      <div class="container">
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
+          <span class="eyebrow-label">Inteligência Real</span>
+          <h2>Um Personal Trainer no Seu Bolso</h2>
+          <p>Veja como o Coach de IA adapta sua rotina na hora conforme sua necessidade real.</p>
+        </div>
 
-</section>
+        <div class="chat-container panel">
+          <div class="chat-bubble chat-user">
+            <span class="chat-author">Você</span>
+            <p>"Quero só 4 exercícios por dia e estou sem halteres hoje. O que eu faço no Treino B?"</p>
+          </div>
 
-<section class="final" id="checkout">
+          <div class="chat-bubble chat-ai">
+            <span class="chat-author">Coach Hybrid IA</span>
+            <p>"Reescrevi seu Treino B para exatamente 4 exercícios usando apenas peso corporal. Foquei em costas e bíceps. Abra o app, a nova rotina já está pronta."</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<h2>
-Start Your Transformation Today
-</h2>
+    <!-- PROVA SOCIAL -->
+    <section>
+      <div class="container">
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
+          <span class="eyebrow-label">Resultados Reais</span>
+          <h2>Quem Usa, Treina com Constância</h2>
+        </div>
 
-<p>
-Join HybridFitness and unlock your full potential with a premium fitness experience built for real results.
-</p>
+        <div class="social-grid">
+          <!-- SUBSTITUIR POR DEPOIMENTO REAL -->
+          <div class="panel testimonial-card">
+            <p>"Treinava sem ordem nenhuma na academia e não saía do lugar. O sistema A/B/C me deu a estrutura que faltava. Ajusto tudo na IA."</p>
+            <div class="testimonial-meta">
+              <span class="testimonial-name">Carlos M., 29 anos</span>
+              <span class="testimonial-result">+4kg de massa</span>
+            </div>
+          </div>
 
-<a href="#"
-class="cta">
-GET ACCESS NOW
-</a>
+          <!-- SUBSTITUIR POR DEPOIMENTO REAL -->
+          <div class="panel testimonial-card">
+            <p>"Trabalho viajando e nunca conseguia manter frequência. Treino no hotel usando halteres ou só peso do corpo. O acesso chegou no e-mail em 2 minutos."</p>
+            <div class="testimonial-meta">
+              <span class="testimonial-name">Fernanda R., 34 anos</span>
+              <span class="testimonial-result">12 meses constante</span>
+            </div>
+          </div>
 
-<div class="price" style="margin-top:25px;">
-$8/month • Cancel Anytime
-</div>
+          <!-- SUBSTITUIR POR DEPOIMENTO REAL -->
+          <div class="panel testimonial-card">
+            <p>"Economizei R$ 300 por mês de personal. Os vídeos me mostram exatamente como fazer e a IA tira minhas dúvidas na hora."</p>
+            <div class="testimonial-meta">
+              <span class="testimonial-name">Roberto K., 41 anos</span>
+              <span class="testimonial-result">-8kg gordura</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-</section>
+    <!-- QUEBRA DE OBJEÇÕES / FAQ ACCORDION -->
+    <section>
+      <div class="container">
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
+          <span class="eyebrow-label">Dúvidas Frequentes</span>
+          <h2>Esclareça Suas Perguntas</h2>
+        </div>
 
-<footer>
-© 2026 HybridFitness. All rights reserved.
-</footer>
+        <div class="faq-container">
+          <div class="faq-item">
+            <button class="faq-button" aria-expanded="false">
+              <span>Quanto tempo dura cada treino?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              <p>As sessões padrão duram entre 30 e 45 minutos. Se você estiver com pressa, pode solicitar ao Coach de IA para compactar o treino para 20 minutos sem perder o estímulo principal.</p>
+            </div>
+          </div>
 
+          <div class="faq-item">
+            <button class="faq-button" aria-expanded="false">
+              <span>Preciso de equipamentos de academia?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              <p>Não. O aplicativo adapta os exercícios automaticamente caso você opte por treinar apenas com o peso do corpo, com halteres simples em casa ou na academia completa.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button" aria-expanded="false">
+              <span>Serve para quem nunca treinou?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              <p>Com certeza. O sistema foi desenvolvido para iniciantes e intermediários. Todos os exercícios incluem vídeos explicativos e orientações passo a passo.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button" aria-expanded="false">
+              <span>Tenho lesão ou limitação física. Posso usar?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              <p>Sim. Você pode informar sua limitação à IA (ex: "tenho desconforto no ombro") e o sistema substituirá os movimentos por alternativas biomecanicamente seguras.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button" aria-expanded="false">
+              <span>Qual é o valor e formas de pagamento?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              <p>A assinatura mensal custa apenas R$ 29,90/mês. O pagamento é processado na Kiwify e pode ser feito via PIX ou Cartão de Crédito.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button" aria-expanded="false">
+              <span>Como recebo o acesso depois de pagar?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              <p>A liberação é automática. Assim que o pagamento for aprovado pela Kiwify, você receberá no seu e-mail cadastrado o link direto para liberar sua conta no aplicativo e começar em minutos.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button" aria-expanded="false">
+              <span>É cobrança mensal? Como cancelo?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              <p>Sim, é uma assinatura mensal recorrente sem fidelidade. Você pode cancelar em 1 clique a qualquer momento direto na plataforma da Kiwify ou através do e-mail de suporte.</p>
+            </div>
+          </div>
+        </div>
+
+        <div style="max-width: 480px; margin: 0 auto; text-align: center;">
+          <!-- SUBSTITUIR PELO LINK DO CHECKOUT KIWIFY -->
+          <a href="#CHECKOUT_KIWIFY" target="_blank" rel="noopener" data-cta="faq" class="btn">COMEÇAR MEU TREINO HOJE</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFERTA E PREÇO -->
+    <section>
+      <div class="container">
+        <div class="pricing-container">
+          <div class="panel pricing-card">
+            <span class="eyebrow-label">Assinatura Mensal Recorrente</span>
+            <h2 style="font-size: 3rem; margin-bottom: 1rem;">Plano Hybrid Fitness</h2>
+            
+            <p class="price-anchor">De R$ 150,00 (Personal Presencial)</p>
+            <div class="price-main">R$ 29<span>,90</span></div>
+            <p class="price-period">Por mês · Pagamento via Kiwify</p>
+
+            <span class="price-badge-terms">Sem fidelidade · Cancele em 1 clique</span>
+
+            <div style="margin-top: 1rem; margin-bottom: 1rem;">
+              <!-- SUBSTITUIR PELO LINK DO CHECKOUT KIWIFY -->
+              <a href="#CHECKOUT_KIWIFY" target="_blank" rel="noopener" data-cta="meio" class="btn">QUERO MEU PLANO AGORA</a>
+              <span class="microcopy">Pagamento seguro na Kiwify · Acesso enviado no seu e-mail em minutos · Cancele quando quiser</span>
+            </div>
+
+            <div class="guarantee-box">
+              <div class="guarantee-icon">7D</div>
+              <div>
+                <h4 style="font-family: var(--font-heading); font-style: italic; color: var(--text-white); font-size: 1.2rem;">Garantia Legal de 7 Dias</h4>
+                <p style="font-size: 0.85rem;">Direito de arrependimento total. Testou e não gostou? Devolvemos 100% do seu dinheiro sem burocracia.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL TELA CHEIA -->
+    <section class="cta-final">
+      <div class="container">
+        <div class="cta-final-box">
+          <span class="eyebrow-label">Decisão Simples</span>
+          <h2>Evolua Seu Corpo em Qualquer Lugar Sem Perder Tempo</h2>
+          <p style="margin-bottom: 2rem;">Assine agora, receba o acesso no e-mail e tenha a rotina exata de treino no seu celular com suporte de IA hoje mesmo.</p>
+          
+          <div style="max-width: 520px; margin: 0 auto;">
+            <!-- SUBSTITUIR PELO LINK DO CHECKOUT KIWIFY -->
+            <a href="#CHECKOUT_KIWIFY" target="_blank" rel="noopener" data-cta="final" class="btn">QUERO MEU PLANO AGORA</a>
+            <span class="microcopy">Pagamento seguro na Kiwify · Acesso enviado no seu e-mail em minutos · Cancele quando quiser</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <p style="font-size: 0.85rem;">© Hybrid Fitness. Todos os direitos reservados.</p>
+      <div class="footer-links">
+        <a href="#">Termos de Uso</a>
+        <a href="#">Políticas de Privacidade</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE CTA BAR -->
+  <div class="sticky-mobile-cta">
+    <!-- SUBSTITUIR PELO LINK DO CHECKOUT KIWIFY -->
+    <a href="#CHECKOUT_KIWIFY" target="_blank" rel="noopener" data-cta="sticky" class="btn" style="padding: 0.85rem 1rem; font-size: 1rem; box-shadow: none;">LIBERAR MEU ACESSO</a>
+  </div>
+
+  <!-- EVENTO DE CONVERSÃO NO CLIQUE DO CTA -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // FAQ Accordion logic
+      const faqButtons = document.querySelectorAll('.faq-button');
+      
+      faqButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          const faqItem = button.parentElement;
+          const isOpen = faqItem.classList.contains('active');
+          
+          document.querySelectorAll('.faq-item').forEach(item => {
+            item.classList.remove('active');
+            item.querySelector('.faq-button').setAttribute('aria-expanded', 'false');
+          });
+          
+          if (!isOpen) {
+            faqItem.classList.add('active');
+            button.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      // Tracking Click Event Listener for Kiwify CTAs
+      const ctaButtons = document.querySelectorAll('[data-cta]');
+      ctaButtons.forEach(button => {
+        button.addEventListener('click', function(e) {
+          const position = this.getAttribute('data-cta');
+          if (typeof gtag === 'function') {
+            gtag('event', 'begin_checkout', {
+              'event_category': 'conversion',
+              'event_label': position,
+              'value': 29.90,
+              'currency': 'BRL'
+            });
+          }
+        });
+      });
+    });
+  </script>
 </body>
 </html>
-```
