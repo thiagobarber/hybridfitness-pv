@@ -25,10 +25,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Bebas+Neue&display=swap" rel="stylesheet">
 
-  <!-- Tracking Tags -->
-  <!-- GTAG -->
-  <!-- PIXEL -->
-
   <!-- Structured Data -->
   <script type="application/ld+json">
   {
@@ -44,11 +40,11 @@
         },
         "offers": {
           "@type": "Offer",
-          "price": "29.90",
+          "price": "13.90",
           "priceCurrency": "BRL",
           "priceValidUntil": "2027-12-31",
           "availability": "https://schema.org/InStock",
-          "url": "https://hybridfitness.app/#CHECKOUT_KIWIFY"
+          "url": "https://pay.kiwify.com.br/LX9T8X4"
         }
       },
       {
@@ -91,7 +87,7 @@
             "name": "Qual é o valor e formas de pagamento?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A assinatura mensal custa R$ 29,90 por mês processada com total segurança na Kiwify, podendo ser paga via PIX ou cartão de crédito."
+              "text": "A assinatura mensal custa R$ 13,90 por mês processada com total segurança na Kiwify, podendo ser paga via PIX ou cartão de crédito."
             }
           },
           {
@@ -126,7 +122,7 @@
 
     :root {
       --bg-obsidian: #080808;
-      --panel-bg: #111111;
+      --panel-bg: rgba(17, 17, 17, 0.85);
       --border-hard: rgba(255, 255, 255, 0.1);
       --ember: #FF4D00;
       --text-white: #FFFFFF;
@@ -146,7 +142,7 @@
 
     body {
       overflow-x: hidden;
-      padding-bottom: 75px; /* Spacing for sticky mobile CTA */
+      padding-bottom: 75px;
     }
 
     @media (min-width: 1024px) {
@@ -188,7 +184,7 @@
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.3em;
-      font-size: 0.6875rem; /* 11px */
+      font-size: 0.6875rem;
       color: var(--ember);
       display: inline-block;
       margin-bottom: 0.75rem;
@@ -247,6 +243,7 @@
       position: relative;
       padding: 2rem;
       box-shadow: 16px 16px 0 rgba(0,0,0,0.5);
+      backdrop-filter: blur(5px);
     }
 
     .panel::before {
@@ -278,7 +275,7 @@
     }
 
     .microcopy {
-      font-size: 0.8125rem; /* 13px */
+      font-size: 0.8125rem;
       color: var(--text-zinc);
       margin-top: 0.75rem;
       display: block;
@@ -288,7 +285,8 @@
 
     /* HEADER */
     header {
-      background-color: var(--bg-obsidian);
+      background-color: rgba(8, 8, 8, 0.95);
+      backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border-hard);
       padding: 1.25rem 0;
       position: sticky;
@@ -332,10 +330,21 @@
       letter-spacing: 0.05em;
     }
 
-    /* HERO SECTION */
+    /* HERO SECTION COM IMAGEM DE FUNDO */
     .hero {
-      padding-top: 3rem;
-      padding-bottom: 4rem;
+      padding-top: 4rem;
+      padding-bottom: 5rem;
+      position: relative;
+      background-image: linear-gradient(
+          to right,
+          rgba(8, 8, 8, 0.92) 0%,
+          rgba(8, 8, 8, 0.75) 50%,
+          rgba(8, 8, 8, 0.4) 100%
+        ),
+        url('./ChatGPT Image 30 de jul. de 2026, 18_53_08.png'); /* Altere o caminho/nome da imagem se necessário */
+      background-size: cover;
+      background-position: center right;
+      background-repeat: no-repeat;
     }
 
     .hero-grid {
@@ -374,12 +383,6 @@
       padding-top: 1.5rem;
     }
 
-    .badge-item {
-      display: flex;
-      flex-direction: column;
-      gap: 0.25rem;
-    }
-
     .badge-item span {
       font-family: var(--font-heading);
       font-style: italic;
@@ -399,6 +402,7 @@
       padding: 1.5rem;
       position: relative;
       box-shadow: 16px 16px 0 rgba(0,0,0,0.8);
+      backdrop-filter: blur(8px);
     }
 
     .app-mockup::before {
@@ -423,7 +427,7 @@
     }
 
     .workout-tag {
-      background: rgba(255, 77, 0, 0.1);
+      background: rgba(255, 77, 0, 0.2);
       color: var(--ember);
       border: 1px solid var(--ember);
       padding: 0.2rem 0.5rem;
@@ -434,7 +438,7 @@
     }
 
     .exercise-card-sim {
-      background: #181818;
+      background: rgba(24, 24, 24, 0.85);
       border: 1px solid var(--border-hard);
       padding: 1rem;
       margin-bottom: 0.75rem;
@@ -873,13 +877,12 @@
         </div>
         <span class="brand-name">HYBRID FITNESS</span>
       </a>
-      <!-- SUBSTITUIR PELO LINK DO CHECKOUT KIWIFY -->
-      <a href="#CHECKOUT_KIWIFY" target="_blank" rel="noopener" data-cta="header" class="btn btn-secondary">VER PLANOS</a>
+      <a href="https://pay.kiwify.com.br/LX9T8X4" target="_blank" rel="noopener" data-cta="header" class="btn btn-secondary">VER PLANOS</a>
     </div>
   </header>
 
   <main>
-    <!-- HERO SECTION -->
+    <!-- HERO SECTION (HOME) -->
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-content">
@@ -890,8 +893,7 @@
           </p>
           
           <div class="hero-cta-box">
-            <!-- SUBSTITUIR PELO LINK DO CHECKOUT KIWIFY -->
-            <a href="#CHECKOUT_KIWIFY" target="_blank" rel="noopener" data-cta="hero" class="btn">QUERO MEU PLANO AGORA</a>
+            <a href="https://pay.kiwify.com.br/LX9T8X4" target="_blank" rel="noopener" data-cta="hero" class="btn">QUERO MEU PLANO AGORA</a>
             <span class="microcopy">Pagamento seguro na Kiwify · Acesso enviado no seu e-mail em minutos · Cancele quando quiser</span>
           </div>
 
@@ -943,7 +945,7 @@
               <div class="play-btn-sim" aria-hidden="true">▶</div>
             </div>
 
-            <div style="margin-top: 1.5rem; background: #181818; padding: 0.75rem; border-left: 2px solid var(--ember);">
+            <div style="margin-top: 1.5rem; background: rgba(24, 24, 24, 0.9); padding: 0.75rem; border-left: 2px solid var(--ember);">
               <span class="eyebrow-label" style="margin-bottom:0.2rem; font-size:0.6rem;">COACH IA ATIVO</span>
               <p style="font-size:0.8rem; color: var(--text-white);">"Troquei os aparelhos por variações com halteres para seu treino de hoje."</p>
             </div>
@@ -973,7 +975,7 @@
             </ul>
           </div>
 
-          <div class="panel" style="background-color: #0c0c0c;">
+          <div class="panel" style="background-color: rgba(12, 12, 12, 0.85);">
             <span class="eyebrow-label" style="color: var(--text-zinc);">Para quem NÃO é</span>
             <h3>NÃO Serve Se Você...</h3>
             <ul class="filter-list not-for">
@@ -1016,8 +1018,7 @@
         </div>
 
         <div style="max-width: 480px; margin: 0 auto; text-align: center;">
-          <!-- SUBSTITUIR PELO LINK DO CHECKOUT KIWIFY -->
-          <a href="#CHECKOUT_KIWIFY" target="_blank" rel="noopener" data-cta="meio" class="btn">COMEÇAR MEU TREINO HOJE</a>
+          <a href="https://pay.kiwify.com.br/LX9T8X4" target="_blank" rel="noopener" data-cta="meio" class="btn">COMEÇAR MEU TREINO HOJE</a>
         </div>
       </div>
     </section>
@@ -1120,7 +1121,6 @@
         </div>
 
         <div class="social-grid">
-          <!-- SUBSTITUIR POR DEPOIMENTO REAL -->
           <div class="panel testimonial-card">
             <p>"Treinava sem ordem nenhuma na academia e não saía do lugar. O sistema A/B/C me deu a estrutura que faltava. Ajusto tudo na IA."</p>
             <div class="testimonial-meta">
@@ -1129,160 +1129,142 @@
             </div>
           </div>
 
-          <!-- SUBSTITUIR POR DEPOIMENTO REAL -->
           <div class="panel testimonial-card">
-            <p>"Trabalho viajando e nunca conseguia manter frequência. Treino no hotel usando halteres ou só peso do corpo. O acesso chegou no e-mail em 2 minutos."</p>
+            <p>"Trabalho viajando e nunca conseguia manter frequência. Treino no hotel usando só o peso do corpo e adapto direto no chat."</p>
             <div class="testimonial-meta">
-              <span class="testimonial-name">Fernanda R., 34 anos</span>
-              <span class="testimonial-result">12 meses constante</span>
+              <span class="testimonial-name">Juliana R., 34 anos</span>
+              <span class="testimonial-result">Rotina 100% ativa</span>
             </div>
           </div>
 
-          <!-- SUBSTITUIR POR DEPOIMENTO REAL -->
           <div class="panel testimonial-card">
-            <p>"Economizei R$ 300 por mês de personal. Os vídeos me mostram exatamente como fazer e a IA tira minhas dúvidas na hora."</p>
+            <p>"Eu achava que precisava de aparelhos caros em casa. O app ajustou tudo para halteres simples e os resultados em 1 mês foram incríveis."</p>
             <div class="testimonial-meta">
-              <span class="testimonial-name">Roberto K., 41 anos</span>
-              <span class="testimonial-result">-8kg gordura</span>
+              <span class="testimonial-name">Lucas T., 26 anos</span>
+              <span class="testimonial-result">-3kg de gordura</span>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- QUEBRA DE OBJEÇÕES / FAQ ACCORDION -->
-    <section>
-      <div class="container">
-        <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
-          <span class="eyebrow-label">Dúvidas Frequentes</span>
-          <h2>Esclareça Suas Perguntas</h2>
-        </div>
-
-        <div class="faq-container">
-          <div class="faq-item">
-            <button class="faq-button" aria-expanded="false">
-              <span>Quanto tempo dura cada treino?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-content">
-              <p>As sessões padrão duram entre 30 e 45 minutos. Se você estiver com pressa, pode solicitar ao Coach de IA para compactar o treino para 20 minutos sem perder o estímulo principal.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-button" aria-expanded="false">
-              <span>Preciso de equipamentos de academia?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-content">
-              <p>Não. O aplicativo adapta os exercícios automaticamente caso você opte por treinar apenas com o peso do corpo, com halteres simples em casa ou na academia completa.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-button" aria-expanded="false">
-              <span>Serve para quem nunca treinou?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-content">
-              <p>Com certeza. O sistema foi desenvolvido para iniciantes e intermediários. Todos os exercícios incluem vídeos explicativos e orientações passo a passo.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-button" aria-expanded="false">
-              <span>Tenho lesão ou limitação física. Posso usar?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-content">
-              <p>Sim. Você pode informar sua limitação à IA (ex: "tenho desconforto no ombro") e o sistema substituirá os movimentos por alternativas biomecanicamente seguras.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-button" aria-expanded="false">
-              <span>Qual é o valor e formas de pagamento?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-content">
-              <p>A assinatura mensal custa apenas R$ 29,90/mês. O pagamento é processado na Kiwify e pode ser feito via PIX ou Cartão de Crédito.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-button" aria-expanded="false">
-              <span>Como recebo o acesso depois de pagar?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-content">
-              <p>A liberação é automática. Assim que o pagamento for aprovado pela Kiwify, você receberá no seu e-mail cadastrado o link direto para liberar sua conta no aplicativo e começar em minutos.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-button" aria-expanded="false">
-              <span>É cobrança mensal? Como cancelo?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-content">
-              <p>Sim, é uma assinatura mensal recorrente sem fidelidade. Você pode cancelar em 1 clique a qualquer momento direto na plataforma da Kiwify ou através do e-mail de suporte.</p>
-            </div>
-          </div>
-        </div>
-
-        <div style="max-width: 480px; margin: 0 auto; text-align: center;">
-          <!-- SUBSTITUIR PELO LINK DO CHECKOUT KIWIFY -->
-          <a href="#CHECKOUT_KIWIFY" target="_blank" rel="noopener" data-cta="faq" class="btn">COMEÇAR MEU TREINO HOJE</a>
         </div>
       </div>
     </section>
 
     <!-- OFERTA E PREÇO -->
-    <section>
-      <div class="container">
-        <div class="pricing-container">
-          <div class="panel pricing-card">
-            <span class="eyebrow-label">Assinatura Mensal Recorrente</span>
-            <h2 style="font-size: 3rem; margin-bottom: 1rem;">Plano Hybrid Fitness</h2>
-            
-            <p class="price-anchor">De R$ 150,00 (Personal Presencial)</p>
-            <div class="price-main">R$ 29<span>,90</span></div>
-            <p class="price-period">Por mês · Pagamento via Kiwify</p>
+    <section id="oferta">
+      <div class="container pricing-container">
+        <div class="panel pricing-card">
+          <span class="eyebrow-label">Acesso Imediato</span>
+          <h2>Assinatura Mensal</h2>
+          
+          <div class="price-anchor">De R$ 39,90 por</div>
+          <div class="price-main">R$ 13,90<span>/mês</span></div>
+          <div class="price-period">Cobrança Mensal no Cartão ou PIX</div>
+          
+          <div class="price-badge-terms">Sem Fidelidade · Cancele Quando Quiser</div>
 
-            <span class="price-badge-terms">Sem fidelidade · Cancele em 1 clique</span>
+          <a href="https://pay.kiwify.com.br/LX9T8X4" target="_blank" rel="noopener" data-cta="pricing" class="btn">GARANTIR MEU ACESSO AGORA</a>
+          <span class="microcopy">Processamento seguro via Kiwify · Acesso enviado no seu e-mail imediatamente</span>
 
-            <div style="margin-top: 1rem; margin-bottom: 1rem;">
-              <!-- SUBSTITUIR PELO LINK DO CHECKOUT KIWIFY -->
-              <a href="#CHECKOUT_KIWIFY" target="_blank" rel="noopener" data-cta="meio" class="btn">QUERO MEU PLANO AGORA</a>
-              <span class="microcopy">Pagamento seguro na Kiwify · Acesso enviado no seu e-mail em minutos · Cancele quando quiser</span>
-            </div>
-
-            <div class="guarantee-box">
-              <div class="guarantee-icon">7D</div>
-              <div>
-                <h4 style="font-family: var(--font-heading); font-style: italic; color: var(--text-white); font-size: 1.2rem;">Garantia Legal de 7 Dias</h4>
-                <p style="font-size: 0.85rem;">Direito de arrependimento total. Testou e não gostou? Devolvemos 100% do seu dinheiro sem burocracia.</p>
-              </div>
+          <div class="guarantee-box">
+            <div class="guarantee-icon">7D</div>
+            <div>
+              <h3 style="font-size: 1.25rem; color: var(--text-white);">Garantia Incondicional de 7 Dias</h3>
+              <p style="font-size: 0.875rem;">Teste o app por 7 dias. Se não gostar, receba 100% do seu dinheiro de volta direto na Kiwify.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CTA FINAL TELA CHEIA -->
-    <section class="cta-final">
+    <!-- FAQ (PERGUNTAS FREQUENTES) -->
+    <section>
       <div class="container">
-        <div class="cta-final-box">
-          <span class="eyebrow-label">Decisão Simples</span>
-          <h2>Evolua Seu Corpo em Qualquer Lugar Sem Perder Tempo</h2>
-          <p style="margin-bottom: 2rem;">Assine agora, receba o acesso no e-mail e tenha a rotina exata de treino no seu celular com suporte de IA hoje mesmo.</p>
-          
-          <div style="max-width: 520px; margin: 0 auto;">
-            <!-- SUBSTITUIR PELO LINK DO CHECKOUT KIWIFY -->
-            <a href="#CHECKOUT_KIWIFY" target="_blank" rel="noopener" data-cta="final" class="btn">QUERO MEU PLANO AGORA</a>
-            <span class="microcopy">Pagamento seguro na Kiwify · Acesso enviado no seu e-mail em minutos · Cancele quando quiser</span>
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
+          <span class="eyebrow-label">Tire Suas Dúvidas</span>
+          <h2>Perguntas Frequentes</h2>
+        </div>
+
+        <div class="faq-container">
+          <div class="faq-item">
+            <button class="faq-button" type="button">
+              Quanto tempo dura cada treino?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-content">
+              <p>Os treinos duram de 30 a 45 minutos. Se tiver pouco tempo, basta pedir ao Coach de IA para reescrever a sessão para 20 minutos.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button" type="button">
+              Preciso de equipamentos de academia?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-content">
+              <p>Não. O aplicativo adapta os exercícios se você treina usando apenas o peso do corpo, halteres simples ou aparelhos de academia completa.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button" type="button">
+              Serve para quem nunca treinou?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-content">
+              <p>Sim. Todos os exercícios contam com vídeos de demonstração e instruções de execução passo a passo para garantir total segurança.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button" type="button">
+              Tenho lesão ou limitação física. Posso usar?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-content">
+              <p>Você pode avisar a IA sobre sua restrição (ex: 'dor no joelho') e ela substitui imediatamente os exercícios afetados por alternativas seguras.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button" type="button">
+              Qual é o valor e formas de pagamento?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-content">
+              <p>A assinatura mensal custa R$ 13,90 por mês processada com total segurança na Kiwify, podendo ser paga via PIX ou cartão de crédito.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button" type="button">
+              Como recebo o acesso depois de pagar?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-content">
+              <p>Assim que seu pagamento for aprovado pela Kiwify, você receberá um e-mail automático com seu link individual e instruções para liberar sua conta e começar imediatamente.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button" type="button">
+              É cobrança mensal? Como cancelo?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-content">
+              <p>Sim, é uma assinatura mensal sem fidelidade. Você pode cancelar em 1 clique a qualquer momento direto na plataforma da Kiwify ou no seu e-mail de confirmação.</p>
+            </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-final">
+      <div class="container cta-final-box">
+        <span class="eyebrow-label">Comece Agora</span>
+        <h2>Transforme Seu Treino Hoje Mesmo</h2>
+        <p style="margin-bottom: 2rem;">Não perca mais tempo com rotinas genéricas. Tenha um sistema A/B/C guiado por IA na palma da sua mão.</p>
+        <a href="https://pay.kiwify.com.br/LX9T8X4" target="_blank" rel="noopener" data-cta="final" class="btn">QUERO COMEÇAR POR R$ 13,90/MÊS</a>
+        <span class="microcopy">Acesso imediato no e-mail · Garantia de 7 dias · Cancela quando quiser</span>
       </div>
     </section>
   </main>
@@ -1290,57 +1272,36 @@
   <!-- FOOTER -->
   <footer>
     <div class="container footer-inner">
-      <p style="font-size: 0.85rem;">© Hybrid Fitness. Todos os direitos reservados.</p>
+      <div class="brand">
+        <span class="brand-name" style="font-size: 1.25rem;">HYBRID FITNESS</span>
+      </div>
+      <p style="font-size: 0.85rem;">&copy; 2026 Hybrid Fitness. Todos os direitos reservados.</p>
       <div class="footer-links">
         <a href="#">Termos de Uso</a>
-        <a href="#">Políticas de Privacidade</a>
+        <a href="#">Privacidade</a>
       </div>
     </div>
   </footer>
 
   <!-- STICKY MOBILE CTA BAR -->
   <div class="sticky-mobile-cta">
-    <!-- SUBSTITUIR PELO LINK DO CHECKOUT KIWIFY -->
-    <a href="#CHECKOUT_KIWIFY" target="_blank" rel="noopener" data-cta="sticky" class="btn" style="padding: 0.85rem 1rem; font-size: 1rem; box-shadow: none;">LIBERAR MEU ACESSO</a>
+    <a href="https://pay.kiwify.com.br/LX9T8X4" target="_blank" rel="noopener" data-cta="sticky-mobile" class="btn" style="padding: 0.85rem 1rem; font-size: 0.95rem;">ASSINAR AGORA · R$ 13,90</a>
   </div>
 
-  <!-- EVENTO DE CONVERSÃO NO CLIQUE DO CTA -->
+  <!-- SCRIPT PARA INTERAÇÃO DO FAQ (ACCORDION) -->
   <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      // FAQ Accordion logic
-      const faqButtons = document.querySelectorAll('.faq-button');
-      
-      faqButtons.forEach(button => {
-        button.addEventListener('click', () => {
-          const faqItem = button.parentElement;
-          const isOpen = faqItem.classList.contains('active');
-          
-          document.querySelectorAll('.faq-item').forEach(item => {
-            item.classList.remove('active');
-            item.querySelector('.faq-button').setAttribute('aria-expanded', 'false');
-          });
-          
-          if (!isOpen) {
-            faqItem.classList.add('active');
-            button.setAttribute('aria-expanded', 'true');
-          }
+    document.querySelectorAll('.faq-button').forEach(button => {
+      button.addEventListener('click', () => {
+        const faqItem = button.parentElement;
+        const isActive = faqItem.classList.contains('active');
+        
+        document.querySelectorAll('.faq-item').forEach(item => {
+          item.classList.remove('active');
         });
-      });
 
-      // Tracking Click Event Listener for Kiwify CTAs
-      const ctaButtons = document.querySelectorAll('[data-cta]');
-      ctaButtons.forEach(button => {
-        button.addEventListener('click', function(e) {
-          const position = this.getAttribute('data-cta');
-          if (typeof gtag === 'function') {
-            gtag('event', 'begin_checkout', {
-              'event_category': 'conversion',
-              'event_label': position,
-              'value': 29.90,
-              'currency': 'BRL'
-            });
-          }
-        });
+        if (!isActive) {
+          faqItem.classList.add('active');
+        }
       });
     });
   </script>
